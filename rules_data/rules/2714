@@ -1,14 +1,8 @@
 id: 2714
-name: Spending Number Cards
+name: Herding Cats
 power: 1.0
 text: |
-  A player CAN, once per week, pay ten number cards, where each of
-  those number cards is of a different type, to gain 25 radiance.
-
-  For any two decimal digits X and Y (which may be the same), a
-  player CAN pay 6 spendies, a number card of type X, and a number
-  card of type Y to grant emself a number card whose type is the
-  last digit of the sum X+Y.
+  A player CAN, once per week, pay 25 cats to gain 25 radiance.
 history:
 - change:
     type: enactment
@@ -20,3 +14,15 @@ history:
   date: 2026-06-21
   agent:
     proposal: "9353"
+- change:
+    type: retitling
+    old-title: "Spending Number Cards"
+    new-title: "Herding Cats"
+  date: 2026-11-29
+  agent:
+    proposal: "9389"
+- change:
+    type: amendment
+  date: 2026-11-29
+  agent:
+    proposal: "9389"

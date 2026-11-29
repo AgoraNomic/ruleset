@@ -13,7 +13,7 @@ text: |
   * gains 15 spendies, if e has not been granted any spendies since
     e last registered;
   * gains 16 Hectares; and
-  * scores the date of eir registration.
+  * gains 1 cat.
 history:
 - change:
     type: enactment
@@ -171,4 +171,9 @@ history:
   date: 2026-03-11
   agent:
     proposal: "9309"
+- change:
+    type: amendment
+  date: 2026-11-29
+  agent:
+    proposal: "9389"
 annotations: []

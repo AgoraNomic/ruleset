@@ -10,20 +10,20 @@ text: |
   The Boulder's Slope is a singleton integer switch defaulting to 1,
   tracked by the Absurdor.
 
-  Each player CAN, once a week, by announcement or by paying a fee
-  of one number card of any type, push the boulder. When a player
-  pushes the Boulder, its Height is increased by 1. At the beginning
-  of each week, if the number of times the boulder was pushed in the
-  previous week plus the highest type of card paid to do so (0 if
-  none) is at least as many times as the Boulder's Slope, then the
-  Boulder's Slope is increased by 1; otherwise, the Boulder's Height
-  is set to 0, and the Boulder's Slope is set to 1. The Absurdor
-  SHOULD list the largest Height and Slope of the Boulder ever
-  reached in eir report.
+  Each player CAN, once a week, push the boulder by announcement.
 
-  Once per week, each player who has pushed the boulder exactly once
-  that week can pay a fee of X spendies, where X is equal to 10 plus
-  the Boulder's Slope, to push the boulder a second time.
+  Each player CAN, once a week, push the boulder by paying a fee of
+  (10 + Slope) spendies.
+
+  Each player CAN, once a week, push the boulder four times by
+  paying a fee of 1 cat.
+
+  At the beginning of each week, if the number of times the boulder
+  was pushed in the previous week is greater than or equal to the
+  Boulder's Slope, then the Boulder's Slope is increased by 1;
+  otherwise, the Boulder's Height is set to 0, and the Boulder's
+  Slope is set to 1. The Absurdor SHOULD list the largest Height and
+  Slope of the Boulder ever reached in eir report.
 history:
 - change:
     type: enactment
@@ -55,6 +55,11 @@ history:
   date: 2026-08-09
   agent:
     proposal: "9364"
+- change:
+    type: amendment
+  date: 2026-11-29
+  agent:
+    proposal: "9389"
 annotations:
 - cfjs:
   - id: '4095'
