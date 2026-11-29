@@ -19,9 +19,9 @@ text: |
   Seven days after a sortition is initiated, its lots period ends,
   after which:
 
-    * If it has two or more valid options, then the ADoP CAN by
-      announcement, and SHALL in a timely fashion after its lots
-      period ends, randomly select one of those options.
+    * If it has two or more valid options, then the ADoP CAN, and
+      SHALL in a timely fashion after its lots period ends, announce
+      a randomly selected one of those options.
 
     * If it has exactly one valid option, then any player CAN by
       announcement select that option.
@@ -61,3 +61,8 @@ history:
   date: 2025-09-07
   agent:
     proposal: "9246"
+- change:
+    type: amendment
+  date: 2026-11-29
+  agent:
+    proposal: "9387"
