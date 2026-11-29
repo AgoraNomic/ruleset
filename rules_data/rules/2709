@@ -19,8 +19,8 @@ text: |
 
   Weather is a secured singleton integer switch with values between
   1 and 100 inclusive, tracked by the Land Managor, with a default
-  value of 50.  Once per week, the Land Managor SHALL select and
-  announce a random integer between 1 and 100 to be that week's
+  value of 50. Once per week, the Land Managor SHALL announce a
+  randomly selected integer between 1 and 100 to be that week's
   Weather. Upon such an announcement, the Weather is flipped to that
   value. At the end of each week, all crops with Resilience lower
   than the current Weather are lost and all crops with Opportunity
@@ -58,3 +58,8 @@ history:
   date: 2026-05-25
   agent:
     proposal: "9343"
+- change:
+    type: amendment
+  date: 2026-11-29
+  agent:
+    proposal: "9386"
