@@ -3,14 +3,14 @@ THE SHORT LOGICAL RULESET
 
 These rulesets are also online at http://agoranomic.org/ruleset/
 
-Date of this ruleset: 17 Nov 2026
+Date of this ruleset: 29 Nov 2026
 
 Last SLR ratification: 12 Oct 2025 ruleset on 11 May 2026
 
 Number of rules currently enacted: 149
 
 Highest ID'd rule in this ruleset: 2726
-Highest ID'd Proposal Passed: 9384
+Highest ID'd Proposal Passed: 9389
 Highest ID'd Rule Enacted: 2726
 
 The header of each rule is formatted as Rule NNNN/R (Power=P), where
@@ -1750,7 +1750,7 @@ Vacations & Delegation
       announcement flip the Delegate of that office to "None".
 
 ------------------------------------------------------------------------
-Rule 2691/4 (Power=2.0)
+Rule 2691/5 (Power=2.0)
 Sortition Procedure
 
       A player CAN by announcement initiate a sortition for a vacant
@@ -1770,9 +1770,9 @@ Sortition Procedure
       Seven days after a sortition is initiated, its lots period ends,
       after which:
       
-        * If it has two or more valid options, then the ADoP CAN by
-          announcement, and SHALL in a timely fashion after its lots
-          period ends, randomly select one of those options.
+        * If it has two or more valid options, then the ADoP CAN, and
+          SHALL in a timely fashion after its lots period ends, announce
+          a randomly selected one of those options.
       
         * If it has exactly one valid option, then any player CAN by
           announcement select that option.
@@ -2926,7 +2926,7 @@ Stamp Scamp
       cause a specified player to gain one stamp of that player's type.
 
 ------------------------------------------------------------------------
-Rule 2499/29 (Power=1)
+Rule 2499/30 (Power=1)
 Welcome Packages
 
       A player CAN, by announcement, cause a specified player to receive
@@ -2940,10 +2940,10 @@ Welcome Packages
       * gains 15 spendies, if e has not been granted any spendies since
         e last registered;
       * gains 16 Hectares; and
-      * scores the date of eir registration.
+      * gains 1 cat.
 
 ------------------------------------------------------------------------
-Rule 2585/13 (Power=1)
+Rule 2585/14 (Power=1)
 Birthday Gifts
 
       It is considered to be a player's Agoran Birthday on the
@@ -2959,9 +2959,8 @@ Birthday Gifts
       the Registrar SHALL announce it.
       
       Upon a correct announcement by a player that eir Agoran Birthday
-      has occurred in the last 15 days, e scores eir Agoran Birthday if
-      e has not scored eir Agoran Birthday by this method for that
-      instance of eir Agoran Birthday.
+      has occurred in the last 15 days, e gains 1 cat, unless e already
+      gained one this way for that instance of eir Agoran Birthday.
 
 ------------------------------------------------------------------------
 Rule 2690/8 (Power=1.0)
@@ -3027,14 +3026,14 @@ Outshining the Sun
       * Each player is granted 16 Hectares.
 
 ------------------------------------------------------------------------
-Rule 2726/0 (Power=1.0)
+Rule 2726/1 (Power=1.0)
 Color
 
       Color is a secured player switch with values grey (default), green,
       purple, and orange. The Paintor is an office, responsible for
       tracking color. Whenever an active player is grey, the Paintor
-      SHALL, in a timely fashion, randomly select either green, purple,
-      or orange, and announce the player and the result. Upon such an
+      SHALL, in a timely fashion, announce a random selection among
+      green, purple, and orange, and the player. Upon such an
       announcement, the player's color is switched to the selected value.
       
       For each non-default color, the first time per week that a proposal
@@ -3083,7 +3082,7 @@ The Land Managor
       the current Crop Season.
 
 ------------------------------------------------------------------------
-Rule 2707/3 (Power=1.0)
+Rule 2707/4 (Power=1.0)
 Pyrite
 
       Pyrite is a type of fixed currency, tracked by the Land Managor.
@@ -3094,8 +3093,7 @@ Pyrite
       that e has gained fewer than 40 Spendies in this way during this
       Agoran month.
       
-      A player CAN pay a fee of 1 number card to gain pyrite equal to
-      the number of the card's type, or 10 pyrite if it was a 0 card.
+      A player CAN pay a fee of 1 cat to gain 20 pyrite.
 
 ------------------------------------------------------------------------
 Rule 2708/2 (Power=1.0)
@@ -3125,7 +3123,7 @@ Crops
       others are out-of-season.
 
 ------------------------------------------------------------------------
-Rule 2709/5 (Power=1.0)
+Rule 2709/6 (Power=1.0)
 The Growth Cycle
 
       A player CAN plant an in-season Crop by paying a fee in Pyrite
@@ -3145,8 +3143,8 @@ The Growth Cycle
       
       Weather is a secured singleton integer switch with values between
       1 and 100 inclusive, tracked by the Land Managor, with a default
-      value of 50.  Once per week, the Land Managor SHALL select and
-      announce a random integer between 1 and 100 to be that week's
+      value of 50. Once per week, the Land Managor SHALL announce a
+      randomly selected integer between 1 and 100 to be that week's
       Weather. Upon such an announcement, the Weather is flipped to that
       value. At the end of each week, all crops with Resilience lower
       than the current Weather are lost and all crops with Opportunity
@@ -3190,64 +3188,34 @@ Numbers, and Cards Thereof
    Distinct denominations dominate desperate, dedicated deck-builders
    during this delightful distribution diversion.
 ------------------------------------------------------------------------
-Rule 2712/0 (Power=1.0)
-Number Cards
+Rule 2712/1 (Power=1.0)
+Cats
 
-      Number cards are a type of asset. Ownership of number cards is
-      restricted to players and contracts. Each number card has a type,
-      which is a decimal digit in the range 0 to 9 inclusive. Number
-      cards with the same type are fungible.
+      Cats are a currency. Ownership of cats is restricted to players
+      and contracts.
       
-      The Numerator is an office, and the recordkeepor of number cards.
+      The Herdor is an office, and the recordkeepor of cats.
 
 ------------------------------------------------------------------------
-Rule 2713/5 (Power=1.0)
-Scoring Numbers
+Rule 2713/6 (Power=1.0)
+Being Acquired by Cats
 
-      Whenever an inquiry case with an ID number is assigned a
-      judgement, if it had never previously been assigned a judgement,
-      its judge scores its ID number, unless its initiator had initiated
-      4 or more other CFJs earlier in the same week that it was
-      initiated.
+      When an inquiry case is assigned a judgement for the first time,
+      its judge gains a cat, unless its initiator had initiated 4 or
+      more other CFJs earlier in the same week that it was initiated.
       
-      Whenever a distributed proposal is adopted, its author scores its
-      ID number, unless its author had submitted 8 or more proposals
-      earlier in the same week that it was submitted.
-      
-      
-      Whenever a player scores a number as described in this rule, the
-      Numerator CAN once by announcement, and SHALL in a timely fashion,
-      grant that player (and, if the number was scored due to the
-      adoption of a proposal, also a randomly chosen other player who
-      voted FOR on a referendum to adopt that proposal) a number card
-      for each digit in that number, whose type is that digit.
-      
-      Whenever a player scores a date, e scores that date in zero-padded
-      MMDD format (for instance, scoring the thirtieth of June would
-      result in scoring the number 0630).
-      
-      Officers SHALL NOT assign ID numbers to distributed proposals or
-      CFJs that are out of sequence, but are given reasonable discretion
-      to determine what "in sequence" means (e.g. officers may choose
-      whether to include or exclude in the numbering sequence entities
-      whose proposal or CFJ status is disputed or unclear). ID numbers
-      that are more than 5 digits long cannot be scored (this is an
-      exception to the other paragraphs of this rule and takes
-      precedence over them).
-      
-      Causing a player to score a number is secured.
+      When a proposal is adopted, its author gains a cat, unless its
+      author had submitted 8 or more proposals earlier in the same week
+      that it was submitted. When a player gains a cat this way, the
+      Herdor CAN once by announcement, and SHALL in a timely fashion,
+      grant a cat to a randomly chosen other player who voted FOR on a
+      referendum to adopt that proposal.
 
 ------------------------------------------------------------------------
-Rule 2714/1 (Power=1.0)
-Spending Number Cards
+Rule 2714/2 (Power=1.0)
+Herding Cats
 
-      A player CAN, once per week, pay ten number cards, where each of
-      those number cards is of a different type, to gain 25 radiance.
-      
-      For any two decimal digits X and Y (which may be the same), a
-      player CAN pay 6 spendies, a number card of type X, and a number
-      card of type Y to grant emself a number card whose type is the
-      last digit of the sum X+Y.
+      A player CAN, once per week, pay 25 cats to gain 25 radiance.
 
 ------------------------------------------------------------------------
 ========================================================================
@@ -3971,7 +3939,7 @@ Hats
       of the game regardless of eir current hat.
 
 ------------------------------------------------------------------------
-Rule 2683/5 (Power=0.5)
+Rule 2683/6 (Power=0.5)
 The Boulder
 
       The Absurdor is a sortitioned office.
@@ -3982,20 +3950,20 @@ The Boulder
       The Boulder's Slope is a singleton integer switch defaulting to 1,
       tracked by the Absurdor.
       
-      Each player CAN, once a week, by announcement or by paying a fee
-      of one number card of any type, push the boulder. When a player
-      pushes the Boulder, its Height is increased by 1. At the beginning
-      of each week, if the number of times the boulder was pushed in the
-      previous week plus the highest type of card paid to do so (0 if
-      none) is at least as many times as the Boulder's Slope, then the
-      Boulder's Slope is increased by 1; otherwise, the Boulder's Height
-      is set to 0, and the Boulder's Slope is set to 1. The Absurdor
-      SHOULD list the largest Height and Slope of the Boulder ever
-      reached in eir report.
+      Each player CAN, once a week, push the boulder by announcement.
       
-      Once per week, each player who has pushed the boulder exactly once
-      that week can pay a fee of X spendies, where X is equal to 10 plus
-      the Boulder's Slope, to push the boulder a second time.
+      Each player CAN, once a week, push the boulder by paying a fee of
+      (10 + Slope) spendies.
+      
+      Each player CAN, once a week, push the boulder four times by
+      paying a fee of 1 cat.
+      
+      At the beginning of each week, if the number of times the boulder
+      was pushed in the previous week is greater than or equal to the
+      Boulder's Slope, then the Boulder's Slope is increased by 1;
+      otherwise, the Boulder's Height is set to 0, and the Boulder's
+      Slope is set to 1. The Absurdor SHOULD list the largest Height and
+      Slope of the Boulder ever reached in eir report.
 
 ------------------------------------------------------------------------
 Rule 2695/5 (Power=0.5)
@@ -4031,17 +3999,18 @@ The Veblen
       destruction from arising again.
 
 ------------------------------------------------------------------------
-Rule 2702/0 (Power=1.0)
+Rule 2702/1 (Power=1.0)
 Agoran Bingo
 
       The Collar is an elected office responsible for administering
       Agoran Bingo.
       
-      Bingo state is a singleton switch tracked by the Collar with
-      possible values paused (default) and unpaused.
       
-      If the bingo state is paused, the Collar CAN flip it to unpaused
-      by announcement, and e SHOULD do so unless there is reasonable
+      Bingo state is a singleton switch tracked by the Collar with
+      possible values paused (default), running, and last call.
+      
+      If the bingo state is paused, the Collar CAN flip it to running by
+      announcement, and e SHOULD do so unless there is reasonable
       uncertainty as to the current bingo state or the validity of a
       claimed bingo, or the Collar is actively drafting, discussing, or
       trying to enact or amend eir administrative regulations. When the
@@ -4049,11 +4018,25 @@ Agoran Bingo
       null and void, a player CANNOT select a bingo board, and a player
       CANNOT call bingo.
       
-      If the bingo state is unpaused, a player whose bingo board
-      contains at least one winning pattern of conditions -- as defined
-      in the Collar's regulations -- that are all satisfied CAN call
-      bingo by announcement. (For clarity, the states of any conditions
-      not in the winning pattern are irrelevant.) Eir announcement:
+      A bingo board is golden under the following circumstances (and no
+      others):
+      
+      a) If the bingo state is running, a player whose bingo board
+         contains at least one winning pattern of conditions -- as
+         defined in the Collar's regulations -- that are all satisfied
+         as of that moment.
+      
+      b) If the bingo state is last call, a player whose bingo board
+         contains at least one winning pattern of conditions -- as
+         defined in the Collar's regulations -- that are all satisfied
+         as of the moment when the bingo state most recently flipped to
+         last call.
+      
+      For clarity, in either case the states of any conditions not in
+      the winning pattern are irrelevant.
+      
+      A player whose board is golden CAN call bingo by announcement.
+      Eir announcement:
       
       1) MUST specify the claimed winning pattern and the conditions it
          contains;
@@ -4066,8 +4049,13 @@ Agoran Bingo
         conditions in the winning pattern is satisfied, other than any
         conditions where such satisfaction is already clearly obvious.
       
-      When a player successfully calls bingo, e wins the game and the
-      bingo state is flipped to paused.
+      When a player successfully calls bingo, if the bingo state is
+      running, it is flipped to last call.
+      
+      7 days after the bingo state most recently flipped to last call,
+      each player who called bingo since that time (including the player
+      whose announcement calling bingo caused it to flip to last call)
+      wins the game, and the bingo state flips to paused.
       
       If no player has successfully called bingo in the previous 3
       months, the Collar can flip the bingo state to paused without 2
